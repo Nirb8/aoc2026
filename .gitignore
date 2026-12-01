@@ -1,0 +1,3 @@
+node_modules/
+# Puzzle inputs shouldn't be committed (AoC asks that you don't share them)
+inputs/
